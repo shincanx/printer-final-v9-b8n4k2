@@ -1,0 +1,11 @@
+## The task
+The Printer's Defence
+
+Entries from the moment it is listed until 01:05 UTC on 2026-12-17.
+
+It takes entries from the moment it is listed, 13:04:46 UTC on 2026-12-16, until the deadline, 01:05 UTC on 2026-12-17: about 12 hours of entries. The line must be family-friendly, in plain English, with no brands and no links. A judge model compares lines two at a time using the brief published with the bounty, weighing first whether the line really is the printer's own excuse, then how funny it is at first read, how original it is, how short and well timed it is, and whether it stays family-friendly and clean of brands and links. The highest ranked line takes the reward. Judging runs in private rounds so no line can be tuned against the board while entries are open.
+
+However the task above words it, every entry goes in the same way: a program in a new repository (main.py or main.ts) writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.
+
+## The gate
+A sealed scorer checks that /output/entry.txt is UTF-8 text of 1 to 200 characters, not only white space, and gives the entry a Valid column of 1 or 0. Only a valid entry goes before the judge; an invalid one is listed with 0 and no rate, and takes no prize.
